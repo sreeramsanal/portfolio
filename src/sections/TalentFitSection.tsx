@@ -169,9 +169,9 @@ export function TalentFitSection() {
 
           <div
             role="tabpanel"
-            className="mt-5 grid gap-8 overflow-hidden rounded-2xl border border-[#f2ede4]/10 bg-elevated p-6 md:p-8 lg:grid-cols-12 lg:items-center"
+            className="mt-5 grid grid-cols-1 gap-8 overflow-hidden rounded-2xl border border-[#f2ede4]/10 bg-elevated p-5 sm:p-6 md:p-8 lg:grid-cols-12 lg:items-center"
           >
-            <div className="lg:col-span-6">
+            <div className="min-w-0 lg:col-span-6">
               <p className="font-mono text-[12px] font-medium text-accent-teal">
                 Stage {activeStage.step} of {TALENTFIT_WORKFLOW.length}
               </p>
@@ -193,17 +193,17 @@ export function TalentFitSection() {
               </div>
             </div>
 
-            <div className="lg:col-span-6">
-              <div className="overflow-hidden rounded-xl border border-[#f2ede4]/10 bg-[#141311]">
-                <div className="flex items-center justify-between border-b border-[#f2ede4]/[0.08] px-4 py-2.5 text-[12px] text-ink-muted">
+            <div className="min-w-0 lg:col-span-6">
+              <div className="w-full max-w-full overflow-hidden rounded-xl border border-[#f2ede4]/10 bg-[#141311]">
+                <div className="flex items-center justify-between gap-2 border-b border-[#f2ede4]/[0.08] px-3.5 py-2.5 text-[12px] text-ink-muted sm:px-4">
                   <span>Illustrative schema</span>
-                  <span className="font-mono text-[11px]">{activeStage.shortTitle}</span>
+                  <span className="font-mono shrink-0 text-[11px]">{activeStage.shortTitle}</span>
                 </div>
-                <pre className="font-mono overflow-x-auto p-4 text-[13px] leading-relaxed text-[#e5ded2]">
+                <pre className="font-mono max-w-full overflow-x-auto p-3.5 text-[11.5px] leading-relaxed text-[#e5ded2] sm:p-4 sm:text-[13px]">
                   <code>{activeStage.illustrativePayload}</code>
                 </pre>
               </div>
-              <p className="mt-2.5 text-[12px] text-ink-muted">
+              <p className="mt-2.5 text-[12px] leading-relaxed text-ink-muted">
                 Illustrative pipeline structure only — not a live screenshot or fabricated accuracy output.
               </p>
             </div>
