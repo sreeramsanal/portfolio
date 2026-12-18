@@ -7,7 +7,7 @@ export const PROFILE: ProfileData = {
   heroHeadline: "Building digital experiences. Engineering intelligent products.",
   heroSupport: "React Native & React Developer | TypeScript | AI Engineering",
   email: "sreeramsanal@gmail.com",
-  siteUrl: "https://sreeram-portfolio.vercel.app",
+  siteUrl: "https://sreeramsanal-portfolio.vercel.app",
   resumePath: "/Sreeram_S_Resume.pdf",
   linkedinUrl: "https://www.linkedin.com/in/sreeramsanal",
   githubUrl: "https://github.com/sreeramsanal",
