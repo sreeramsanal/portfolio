@@ -1,4 +1,4 @@
-# Sreeram S — 3D Developer Portfolio
+# Sreeram S — Developer Portfolio
 
 Personal portfolio built with **Next.js (App Router)**, **React**, **TypeScript**, **Tailwind CSS v4**, **Three.js / React Three Fiber**, **@react-three/drei**, **GSAP / ScrollTrigger**, and **Lucide React**.
 
